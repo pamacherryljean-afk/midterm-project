@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Waste Segregation Guide - Categories</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h2>Waste Guide</h2>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="search.html">Search</a></li>
+    <li><a href="categories.html">Categories</a></li>
+  </ul>
+</nav>
+
+<section class="categories">
+  <h2>Waste Categories</h2>
+
+  <div class="buttons">
+    <button class="bio" onclick="showCategory('bio')">Biodegradable</button>
+    <button class="recycle" onclick="showCategory('recycle')">Recyclable</button>
+    <button class="nonbio" onclick="showCategory('nonbio')">Non-Biodegradable</button>
+  </div>
+
+  <div id="categoryDisplay"></div>
+
+  <!-- Definition box starts empty -->
+  <div id="definitionBox" class="definition-box"></div>
+</section>
+
+<footer>
+  <p>Waste Segregation Guide | Cherryl Pama @2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

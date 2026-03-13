@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Waste Segregation Guide - Search</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h2>Waste Guide</h2>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="search.html">Search</a></li>
+    <li><a href="categories.html">Categories</a></li>
+  </ul>
+</nav>
+
+<section class="search-section">
+  <h2>Search Waste Item</h2>
+  <input type="text" id="searchInput" placeholder="Enter waste item" onkeyup="showSuggestions()">
+  <button class="bio" onclick="searchWaste()">Search</button>
+
+  <ul id="suggestions"></ul>
+  
+  <!-- Definition box with category color -->
+  <div id="definitionBox" class="definition-box"></div>
+</section>
+
+<section class="tips">
+  <h2>Eco-Friendly Waste Tips</h2>
+  <ul>
+    <li>Bring reusable bags when shopping.</li>
+    <li>Avoid single-use plastics.</li>
+    <li>Separate recyclable materials properly.</li>
+    <li>Compost food scraps and organic waste.</li>
+    <li>Reduce, Reuse, Recycle whenever possible.</li>
+  </ul>
+</section>
+
+<section class="quiz-section">
+  <h2>Waste Segregation Quiz</h2>
+  <p id="quizQuestion"></p>
+  <button class="bio" onclick="checkAnswer('bio')">Biodegradable</button>
+  <button class="recycle" onclick="checkAnswer('recycle')">Recyclable</button>
+  <button class="nonbio" onclick="checkAnswer('nonbio')">Non-Biodegradable</button>
+  <p id="quizResult"></p>
+</section>
+
+<footer>
+  <p>Waste Segregation Guide | Cherryl Pama @2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

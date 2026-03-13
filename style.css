@@ -1,0 +1,215 @@
+/* GENERAL */
+body {
+  font-family: Arial, sans-serif;
+  margin:0;
+  background:#f4f6f7;
+  text-align:center;
+}
+
+/* NAVIGATION */
+nav {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#2e7d32;
+  color:white;
+  padding:15px;
+  position: sticky;
+  top:0;
+  z-index:1000;
+}
+
+nav ul {
+  list-style:none;
+  display:flex;
+  gap:20px;
+  margin:0;
+  padding:0;
+}
+
+nav a {
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+/* HOME SECTION */
+.home-section {
+  background:#e8f5e9;
+  padding:40px;
+  text-align:center;
+}
+
+.home-image {
+  width: 300px;
+  max-width: 100%;
+  display:block;
+  margin:20px auto;
+  border-radius:10px;
+}
+
+/* SEARCH AND CATEGORIES SECTIONS */
+.search-section, .categories {
+  padding:30px;
+  background:#f4f6f7;
+}
+
+/* INPUTS AND BUTTONS */
+input {
+  padding:10px;
+  width:200px;
+  border-radius:5px;
+  border:1px solid #ccc;
+}
+
+button {
+  padding:10px 15px;
+  margin:5px;
+  border:none;
+  cursor:pointer;
+  color:white;
+  border-radius:5px;
+  font-weight:bold;
+}
+
+/* BUTTON COLORS */
+.bio { background:#4caf50; }
+.recycle { background:#2196f3; }
+.nonbio { background:#f44336; }
+
+/* CATEGORY DISPLAY CARDS */
+#categoryDisplay {
+  margin: 20px auto;
+  width: 90%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  width: 250px;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+/* Category badge/pill */
+.card .category-label {
+  padding: 5px 10px;
+  border-radius: 50px;
+  font-size: 0.9em;
+  color: white;
+  margin-top: 10px;
+  text-transform: capitalize;
+}
+
+.card.bio .category-label { background: #4caf50; }
+.card.recycle .category-label { background: #2196f3; }
+.card.nonbio .category-label { background: #f44336; }
+
+/* Placeholder images in cards */
+.card img {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 10px;
+}
+
+/* FILTER LIST */
+#filterList {
+  list-style:none;
+  padding:0;
+  margin-top:15px;
+}
+
+/* FOOTER */
+footer {
+  background:#333;
+  color:white;
+  padding:15px;
+  margin-top:40px;
+}
+
+/* RESPONSIVE */
+@media (max-width:600px){
+  nav { flex-direction:column; }
+  nav ul { flex-direction:column; }
+  #categoryDisplay { width:100%; }
+}
+
+/* DEFINITION BOX */
+.definition-box {
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  font-weight: bold;
+  text-align: center;
+  color: white;         /* text color white */
+  transition: all 0.4s ease; /* smooth color & fade transition */
+}
+
+/* CATEGORY COLORS FOR DEFINITION BOX */
+.definition-box.bio { background-color: #4caf50; }
+.definition-box.recycle { background-color: #2196f3; }
+.definition-box.nonbio { background-color: #f44336; }
+
+/* FADE-IN ANIMATION */
+.definition-box.fade-in {
+  animation: fadeIn 0.5s ease forwards;
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(-10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* SEARCH SUGGESTIONS */
+#suggestions{
+  list-style:none;
+  padding:0;
+  margin:10px auto;
+  width:200px;
+  background:white;
+  border-radius:5px;
+}
+
+#suggestions li{
+  padding:8px;
+  cursor:pointer;
+}
+
+#suggestions li:hover{
+  background:#e0e0e0;
+}
+
+/* TIPS SECTION */
+.tips{
+  background:#ffffff;
+  padding:25px;
+  margin:30px auto;
+  width:80%;
+  border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.tips ul{
+  list-style:none;
+  padding:0;
+}
+
+.tips li{
+  margin:10px 0;
+}
